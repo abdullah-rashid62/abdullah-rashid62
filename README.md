@@ -6,7 +6,7 @@ I build the backend that AI products run on: FastAPI services, SQL databases, ag
 
 ## Projects
 
-- **[ArtLoom360](https://github.com/abdullah-rashid62/artloom360-backend)**: FastAPI + MySQL backend for an artist platform: JWT accounts, artworks, digital exhibitions, portfolio sites, orders and signed media uploads. In active development.
+- **ArtLoom360** ([frontend](https://github.com/abdullah-rashid62/artloom360-frontend) · [backend](https://github.com/abdullah-rashid62/artloom360-backend)): my final-year project. An artist platform with a 3D exhibition editor and first-person walk-through gallery (React + Three.js), on a FastAPI + MySQL backend with JWT accounts, artworks, exhibitions, portfolio sites, orders and signed Cloudinary uploads.
 - **[Healthcare LLM Bench](https://github.com/abdullah-rashid62/healthcare-rag-llm-bench)** (research plan, no results yet): can RAG plus a fine-tuned small model (SFT, then DPO) get close to a large model on grounded insurance-denial analysis at a lower cost?
 
 ## Open source
