@@ -1,106 +1,23 @@
-# Hi, I'm Abdullah Rashid 👋
+# Hi, I'm Abdullah Rashid
 
-### AI & Backend Engineer | Building Reliable LLM Systems, APIs & Agentic Workflows
+Backend & AI engineer in Lahore, Pakistan. Open to remote roles at startups (AI product engineer / forward deployed engineer).
 
-I build **backend systems around AI** — from production-style FastAPI services and RAG pipelines to agentic workflows, voice AI, and LLM-powered applications.
+I build the backend that AI products run on: FastAPI services, SQL databases, agent workflows and retrieval. I spent two years part-time on a startup team building a pre-launch AI platform. That work is under NDA, so everything public here is built from scratch.
 
-I'm particularly interested in the engineering that happens **around the model**: retrieval, APIs, databases, orchestration, evaluation, security, observability, and human-in-the-loop workflows.
+## Projects
 
----
+- **[ArtLoom360](https://github.com/abdullah-rashid62/artloom360-backend)**: FastAPI + MySQL backend for an artist platform: JWT accounts, artworks, digital exhibitions, portfolio sites, orders and signed media uploads. In active development.
+- **[Healthcare LLM Bench](https://github.com/abdullah-rashid62/healthcare-rag-llm-bench)** (research plan, no results yet): can RAG plus a fine-tuned small model (SFT, then DPO) get close to a large model on grounded insurance-denial analysis at a lower cost?
 
-## 🎨 ArtLoom360
+## Open source
 
-**ArtLoom360** is a platform that lets artists create immersive **3D virtual exhibitions**, showcase their work, interact with visitors, and understand audience engagement.
+- **VoiceStudio [#2459](https://github.com/debpalash/VoiceStudio/pull/2459)** (merged): fixed MCP tool and resource response serialization (proper JSON instead of Python string conversion) and added regression tests.
+- **Floodgate [#1](https://github.com/naumanAhmed3/floodgate/pull/1)** (in review): removed a clock-skew risk in a Go + PostgreSQL distributed rate limiter by using database time after taking the advisory lock, with integration tests.
 
-The backend covers areas such as:
+## Stack
 
-- Authentication & authorization
-- REST APIs
-- PostgreSQL data modeling
-- Analytics
-- Exhibition management
-- Artwork management
-- Comments & messaging
-- Notifications
-- Orders & monetization
-- Scalable backend architecture
+Python · FastAPI · Pydantic · SQLAlchemy · LangChain / LangGraph · RAG · MCP · Docker · React
 
-**Stack:** `FastAPI` · `PostgreSQL` · `React` · `Three.js` · `Docker`
+## Contact
 
----
-
-## 🧰 Tech I Work With
-
-**Backend**
-
-`Python` · `FastAPI` · `Flask` · `REST APIs` · `PostgreSQL` · `MySQL`
-
-**AI / LLM Systems**
-
-`LangChain` · `LangGraph` · `RAG` · `LLMs` · `LoRA` · `QLoRA` · `PEFT`
-
-**Vector Search**
-
-`Milvus` · `FAISS` · `pgvector`
-
-**Voice AI**
-
-`Whisper` · `ElevenLabs` · `LiveKit`
-
-**Automation**
-
-`n8n` · `Make`
-
-**Engineering**
-
-`Docker` · `Git` · `GitHub Actions` · `Pytest` · `Sentry`
-
-**Frontend**
-
-`React` · `Vite` · `Three.js` · `React Three Fiber`
-
----
-
-## 🧩 What I Care About
-
-> AI models are only one part of an AI product.  
-> The interesting engineering starts when you have to make them reliable, contextual, secure, observable and useful in the real world.
-
-I'm going deeper into:
-
-- Backend system design
-- Production FastAPI architecture
-- Agentic AI systems
-- RAG reliability
-- LLM evaluation
-- AI security
-- MCP
-- Distributed systems
-- Open-source engineering
-
----
-
-## 🤝 Open to
-
-I'm interested in opportunities involving:
-
-**Backend Engineering · AI Engineering · LLM Applications · RAG · Agentic Systems · Applied AI**
-
-I'm also actively contributing to open-source projects and building in public.
-
----
-
-## 📫 Connect With Me
-
-- **LinkedIn:** [linkedin.com/in/ark101](https://www.linkedin.com/in/ark101/)
-- **Email:** [arkbusi062@gmail.com](mailto:arkbusi062@gmail.com)
-- **GitHub:** [@abdullah-rashid62](https://github.com/abdullah-rashid62)
-
----
-
-> **Building systems where AI meets real backend engineering.**
-
-<!---
-abdullah-rashid62/abdullah-rashid62 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+[LinkedIn](https://www.linkedin.com/in/ark101/) · arkbusi062@gmail.com
